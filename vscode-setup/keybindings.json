@@ -1,0 +1,7 @@
+[
+  {
+    "key": "alt+c",
+    "command": "copyRelativeFilePath",
+    "when": "!editorFocus"
+  }
+]

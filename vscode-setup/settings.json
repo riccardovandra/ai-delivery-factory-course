@@ -1,0 +1,22 @@
+{
+  "workbench.colorTheme": "GitHub Dark",
+  "workbench.iconTheme": "symbols",
+  "window.zoomLevel": 1,
+  "workbench.statusBar.visible": false,
+  "workbench.activityBar.location": "top",
+  "window.commandCenter": false,
+  "window.customTitleBarVisibility": "windowed",
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
+  "workbench.startupEditor": "none",
+  "chat.commandCenter.enabled": false,
+  "chat.disableAIFeatures": true,
+
+  "claudeCode.preferredLocation": "panel",
+  "claudeCode.allowDangerouslySkipPermissions": true,
+
+  "markdownWysiwyg.autoOpen": true,
+  "markdownWysiwyg.hideToolbar": true,
+  "markdownWysiwyg.showCard": false,
+  "markdownWysiwyg.contentPadding": "compact",
+  "markdownWysiwyg.accentTheme": "blue"
+}
