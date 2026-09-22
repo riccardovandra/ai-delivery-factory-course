@@ -1,14 +1,18 @@
 # AI Delivery Factory Course
 
-Supporting documents for the AI Delivery Factory course. Each folder maps to one step of the setup section.
+Supporting material for the AI Delivery Factory course.
 
-| Folder | Step | What is inside |
-| --- | --- | --- |
-| `vscode-setup/` | Before Step #7: The Editor | VS Code profile, settings and keybindings for the course interface |
-| `claude-md/` | Step #7: The System File | The CLAUDE.md framework and a template you fill in by hand |
+| Folder | What is inside |
+| --- | --- |
+| `starter-kit/` | The full starter kit: five skills, the shared context contract, and empty `context/` and `workspace/` trees |
+| `vscode-setup/` | VS Code profile, settings, keybindings, and install guide |
 
 ## How to use
 
-1. Read the framework once. It tells you what belongs in the file and what does not.
-2. Copy the template into the root of your workspace as `CLAUDE.md` (or `AGENTS.md` for Codex).
-3. Replace every `{placeholder}`. Delete any line that is not true for you on every message.
+1. Clone this repo, or download the starter kit zip from the course.
+2. Open `starter-kit/` in Claude Code or Codex.
+3. Read `starter-kit/START-HERE.md`, then invoke `setup`.
+
+Setup asks which platform you use, then builds your `AGENTS.md`, your context, your workspace structure, your unit delivery skills, the process preview, and the tool connections the process needs. It saves answers as it goes, so an interrupted session resumes instead of restarting.
+
+The kit ships no business facts. Everything under `context/` and `workspace/` is created by your own setup run.
