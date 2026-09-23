@@ -5,8 +5,8 @@
     "last_review": null,
     "path": ".agents/skills/setup",
     "kind": "starter-kit",
-    "version": "1.4",
-    "validation_status": "workspace architecture moved after process building; structural checks pass; native discovery and live interview unverified"
+    "version": "1.5",
+    "validation_status": "connect-tools moved before skill build and rewritten around directory lookup; architecture after process building; structural checks pass; native discovery and live interview unverified"
   },
   "prime": {
     "threshold": 3,

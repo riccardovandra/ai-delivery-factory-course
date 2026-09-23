@@ -2,7 +2,7 @@
 
 Decide how delivery work is organized once the unit is defined, so the structure fits the work rather than the reverse. Offer a menu of known skeletons rather than asking the user to invent a structure. The work folder's own internals are set by process building; this module decides only what sits above the work folder, and mirrors that same axis into `context/`.
 
-Run this module after process building and before the Meta Builder handoff. The unit, its steps, and who it is delivered for are known by then, and no skill has yet committed to a path.
+Run this module after process building and tool connection, and before the Meta Builder handoff. The unit, its steps, and who it is delivered for are known by then, and no skill has yet committed to a path.
 
 ## 1. Read the shape already captured
 

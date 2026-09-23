@@ -23,8 +23,8 @@ The setup interview produces AGENTS.md using three parts: workspace purpose, how
         context-building.md  # context interview
         process-building.md  # unit and build handoff
         process-preview.md   # process map contract
+        connect-tools.md     # tool lookup, connection, and verification
         workspace-architecture.md # delivery structure menu and naming convention
-        connect-tools.md     # tool connection and verification
     scripts/
         render_process.py    # standalone HTML renderer
     docs/
@@ -36,9 +36,9 @@ The setup interview produces AGENTS.md using three parts: workspace purpose, how
 
 1. Read the initial platform selection and verify AGENTS.md loading; resume saved setup state.
 2. Collect introductory answers and build root agent instructions using the user's operating framework.
-3. Run context-building and process-building, render the process blocks, then choose the workspace architecture that fits the defined unit.
-4. Hand bounded skill assignments to Meta Builder subagents and refresh the preview after building.
-5. Connect required tools using available host connection flows. Verify the needed capabilities and preserve pending sign-in or permission actions.
+3. Run context-building and process-building, then render the process blocks.
+4. Connect the tools each step needs: look them up in the platform's connector or plugin directory, guide the user through connecting, fall back to a custom connector or Printing Press, and verify with read-only checks.
+5. Choose the workspace architecture that fits the defined unit, then hand bounded skill assignments to Meta Builder subagents and refresh the preview after building.
 6. Refresh instruction links and the process preview, check readiness, and save the next action.
 
 The skill needs Read and write access to kit files; Python 3 for the dependency-free preview renderer; Meta Builder and its available build tools for delivery skills.
