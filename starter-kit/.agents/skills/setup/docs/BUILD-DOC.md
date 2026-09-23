@@ -21,9 +21,9 @@ The setup interview produces AGENTS.md using three parts: workspace purpose, how
         platform-check.md    # platform and AGENTS.md verification
         agent-instructions.md # root operating instructions
         context-building.md  # context interview
-        workspace-architecture.md # delivery structure menu and naming convention
         process-building.md  # unit and build handoff
         process-preview.md   # process map contract
+        workspace-architecture.md # delivery structure menu and naming convention
         connect-tools.md     # tool connection and verification
     scripts/
         render_process.py    # standalone HTML renderer
@@ -36,7 +36,7 @@ The setup interview produces AGENTS.md using three parts: workspace purpose, how
 
 1. Read the initial platform selection and verify AGENTS.md loading; resume saved setup state.
 2. Collect introductory answers and build root agent instructions using the user's operating framework.
-3. Run context-building and process-building, then render the process blocks.
+3. Run context-building and process-building, render the process blocks, then choose the workspace architecture that fits the defined unit.
 4. Hand bounded skill assignments to Meta Builder subagents and refresh the preview after building.
 5. Connect required tools using available host connection flows. Verify the needed capabilities and preserve pending sign-in or permission actions.
 6. Refresh instruction links and the process preview, check readiness, and save the next action.

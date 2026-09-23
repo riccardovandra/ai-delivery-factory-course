@@ -36,7 +36,7 @@ For accepted changes, inspect the indexed active work and identify relevant assu
 - Missing information, access, and unresolved questions.
 - Last saved date.
 
-Track completion separately for platform selection/verification, agent instructions, context building, workspace architecture, process building and preview, delivery skill creation, tool connection, and readiness checks. `AGENTS.md` records workspace purpose, how to work with the user, and how to communicate with the user alongside the kit's operating rules. Do not create CLAUDE.md.
+Track completion separately for platform selection/verification, agent instructions, context building, process building and preview, workspace architecture, delivery skill creation, tool connection, and readiness checks. `AGENTS.md` records workspace purpose, how to work with the user, and how to communicate with the user alongside the kit's operating rules. Do not create CLAUDE.md.
 
 `workspace/setup/platform.json` records the selected platform, its native config and skill directories, AGENTS.md as the instruction file, and whether automatic instruction loading was verified with evidence. Reuse the saved selection. All starter skills ship in `.agents/skills/` and `.claude` links to `.agents`; choosing a platform never moves or copies them. File presence does not certify host behavior. Resolve generated skill and configuration paths from this record. General business context and delivery state stay in context/ and workspace/ on either platform.
 

@@ -1,12 +1,12 @@
 # Workspace architecture
 
-Decide how delivery work is organized before any unit is defined. Offer a menu of known skeletons rather than asking the user to invent a structure. The work folder's own internals are set by process building; this module decides only what sits above the work folder, and mirrors that same axis into `context/`.
+Decide how delivery work is organized once the unit is defined, so the structure fits the work rather than the reverse. Offer a menu of known skeletons rather than asking the user to invent a structure. The work folder's own internals are set by process building; this module decides only what sits above the work folder, and mirrors that same axis into `context/`.
 
-Run this module after context building and before process building. The business shape is known by then, and no unit has yet committed to a path.
+Run this module after process building and before the Meta Builder handoff. The unit, its steps, and who it is delivered for are known by then, and no skill has yet committed to a path.
 
 ## 1. Read the shape already captured
 
-Read `context/general/business-profile.md` and saved setup answers. Identify whether delivery is grouped by named external clients, by named pushes producing repeated outputs, by internal ongoing tracks, or by nothing above the individual job. Use this to rank the menu, not to skip it. Present the ranked menu and let the user choose.
+Read `context/general/business-profile.md`, saved setup answers, the unit pages under `context/unit/`, and `workspace/setup/unit-spec.md`. From the unit's start trigger, recipient, and outputs, identify whether delivery is grouped by named external clients, by named pushes producing repeated outputs, by internal ongoing tracks, or by nothing above the individual job. Use this to rank the menu, not to skip it. Present the ranked menu and let the user choose.
 
 ## 2. Present the skeleton menu
 
@@ -83,4 +83,4 @@ Extend `workspace/index.md` to carry the grouping identity as its own column, so
 
 ## 7. Save state
 
-Record the chosen skeleton, the confirmed naming convention, the created paths, and the next action in `workspace/setup/state.md`. Track this module's completion separately from context building and process building. Process building then writes its unit outputs into the established shape instead of inventing a location.
+Record the chosen skeleton, the confirmed naming convention, the created paths, and the next action in `workspace/setup/state.md`. Track this module's completion separately from context building and process building. Add the path shape and naming convention to `workspace/setup/unit-spec.md` so the skills Meta Builder generates derive their work paths from `architecture.json` instead of inventing a location.
